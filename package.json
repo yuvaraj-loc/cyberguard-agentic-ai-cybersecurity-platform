@@ -1,0 +1,10 @@
+{
+  "name": "cyberguard-local-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-only, deterministic CyberGuard security investigation demo",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
